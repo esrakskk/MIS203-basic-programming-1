@@ -10,3 +10,9 @@ for amount in sales:
 print(f"Total: {total:.2f} TRY")
 
 print(f"Average: {total / len(sales):.2f} TRY")
+
+
+sum(sales)
+max(sales)
+min(sales)
+len(sales)

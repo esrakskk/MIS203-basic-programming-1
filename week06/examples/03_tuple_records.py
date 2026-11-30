@@ -2,6 +2,10 @@ product = ("P-101", "Notebook", 75.0)
 
 code, name, price = product
 
+product[0] = "P-102"  # This will raise a TypeError because tuples are immutable.
+
+
+
 print(f"{code}: {name}, {price:.2f} TRY")
 # A tuple is useful for a small record we do not plan to change.
 
